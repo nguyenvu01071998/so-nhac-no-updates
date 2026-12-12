@@ -1,8 +1,8 @@
 {
-  "version": "0.5.1",
-  "url": "https://nguyenvu01071998.github.io/so-nhac-no-updates/bundles/so-nhac-no-0.5.1.zip",
-  "checksum": "1fc8eee4a48cd0023c18d5628bf71094a70182486f758825781b8c13a8933a06",
-  "minNativeCode": 500,
-  "notes": "Trang chủ hiện thêm thứ trong tuần, ví dụ: Hôm nay là thứ Bảy, 12/12/2026.",
-  "date": "2026-12-12T04:49:35.225Z"
+  "version": "0.6.0",
+  "url": "https://nguyenvu01071998.github.io/so-nhac-no-updates/bundles/so-nhac-no-0.6.0.zip",
+  "checksum": "45abc620a896410f44cc3f0b2a735c4341db750c25b76121d3a4540f1a21f4ef",
+  "minNativeCode": 600,
+  "notes": "Thêm sao lưu ra file JSON và khôi phục từ file (Cài đặt → Sao lưu dữ liệu). Bản này cần cài APK mới.",
+  "date": "2026-12-12T04:54:58.382Z"
 }
